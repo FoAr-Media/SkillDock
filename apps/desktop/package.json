@@ -23,7 +23,7 @@
     "lucide-react": "^1.79.0",
     "react": "^19",
     "react-dom": "^19",
-    "vite": "^8",
+    "vite": "^8.4.0",
     "zod": "^4.6.7"
   },
   "description": "Local-first desktop manager for Claude skills, MCP servers, plugins and configuration",
